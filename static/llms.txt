@@ -1,12 +1,12 @@
 # Chukwunedum Davidson (Nedu)
 
-> Senior QA, Security & Software Engineer based in Lagos, Nigeria. Independently available for remote contract QA automation, test strategy, release-quality, and product-security work.
+> Senior QA, Security & Software Engineer based in Lagos, Nigeria. Independently available for remote contract AI-enabled QA (LLM output evaluation), QA automation, test strategy, release-quality, and product-security work.
 
 Canonical site: https://nedum.xyz/
 
 ## Summary
 
-Seven years of software engineering with five-plus years of quality and security ownership: risk-based test strategy, maintainable automation (Playwright, Cypress, Selenium, Appium), API/data/integration testing, CI/CD quality gates, release sign-off, and product security (authorization, OAuth, multi-tenant isolation, SSRF, CORS). Credited with 2 CVEs and 3 GitHub Security Advisories from independent, authorized vulnerability research.
+Seven years of software engineering with five-plus years of quality and security ownership: risk-based test strategy, maintainable automation (Playwright, Cypress, Selenium, Appium), API/data/integration testing, CI/CD quality gates, release sign-off, AI-enabled QA (golden-set evaluation of LLM output, precision and recall, source-grounded answers, and regression gates on prompt and model changes), and product security (authorization, OAuth, multi-tenant isolation, SSRF, CORS). Credited with 2 CVEs and 3 GitHub Security Advisories from independent, authorized vulnerability research.
 
 ## Best fit
 
@@ -18,6 +18,7 @@ Seven years of software engineering with five-plus years of quality and security
 ## Evidence
 
 - Lead finding: one reused JWT secret signed six unrelated token purposes with no audience claim, letting a free account forge SUPERADMIN on a payments SaaS (Postiz). CVE-2026-48781, critical, 3 public advisories, fixed by the maintainers in 55 minutes. Writeup: https://shippedwithbugs.com/writeups/postiz
+- Grounded Extraction QA (https://qa.nedum.xyz/, source https://github.com/nedu-m/grounded-extraction-qa): QA harness for AI that extracts figures from financial statements. Golden-set precision, recall and grounded recall across six labelled statements; every extracted value must quote its source line, and fabricated citations are caught; a CI release gate fails any prompt or model change that makes a field worse; 343 pytest tests.
 - Independent research at [Shipped With Bugs](https://shippedwithbugs.com/): 31 workflows mapped, 79 test scenarios, 45 automated checks, 15 escaped defects captured; repeat regression cut from 8 hours to 2. Public credit for 2 CVEs and 3 GitHub Security Advisories.
 - Release ownership, Africa Tech Policy Tracker (13 services): 29 requirements turned into 67 risk-based scenarios, 43 automated checks, 19 deployments steered, 2,517 monthly users; full regression cut from 2 days to 7 hours; no release approved with a known blocker open.
 - Enterprise validation, DataFlex: average field-defect reproduction cut from 2 days to under 4 hours across 35 escalations, 4 product ecosystems, 21 customer environments.
