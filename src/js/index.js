@@ -1,9 +1,3 @@
-const yearEl = document.getElementById('footerYear');
-
-if (yearEl) {
-  yearEl.textContent = new Date().getFullYear();
-}
-
 const externalLinks = document.querySelectorAll('a[target="_blank"]');
 
 externalLinks.forEach((link) => {

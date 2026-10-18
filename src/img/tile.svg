@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <rect width="80" height="80" fill="#f7f5ef"/>
+  <!-- wash ring that joins neighbouring tiles into circles across the seams -->
+  <g fill="none" stroke="#7d93c4" stroke-width="3">
+    <circle cx="40" cy="40" r="27"/>
+  </g>
+  <!-- corner quarter rosettes: four tiles meet to make one rosette -->
+  <g fill="#1b3f8f">
+    <circle cx="0" cy="0" r="15"/>
+    <circle cx="80" cy="0" r="15"/>
+    <circle cx="0" cy="80" r="15"/>
+    <circle cx="80" cy="80" r="15"/>
+  </g>
+  <g fill="#f7f5ef">
+    <circle cx="0" cy="0" r="9"/>
+    <circle cx="80" cy="0" r="9"/>
+    <circle cx="0" cy="80" r="9"/>
+    <circle cx="80" cy="80" r="9"/>
+  </g>
+  <g fill="#c9a227">
+    <circle cx="0" cy="0" r="4"/>
+    <circle cx="80" cy="0" r="4"/>
+    <circle cx="0" cy="80" r="4"/>
+    <circle cx="80" cy="80" r="4"/>
+  </g>
+  <!-- central quatrefoil of painted petals -->
+  <g fill="#1b3f8f">
+    <path id="p" d="M40 13 C47 22 47 30 40 37 C33 30 33 22 40 13 Z"/>
+    <use href="#p" transform="rotate(90 40 40)"/>
+    <use href="#p" transform="rotate(180 40 40)"/>
+    <use href="#p" transform="rotate(270 40 40)"/>
+  </g>
+  <!-- diagonal leaves in the lighter wash -->
+  <g fill="#7d93c4">
+    <path id="l" d="M40 40 C46 34 53 32 58 33 C57 38 55 45 49 49 Z" transform="rotate(-45 40 40) translate(0 -2)"/>
+    <use href="#l" transform="rotate(90 40 40)"/>
+    <use href="#l" transform="rotate(180 40 40)"/>
+    <use href="#l" transform="rotate(270 40 40)"/>
+  </g>
+  <circle cx="40" cy="40" r="4.5" fill="#f7f5ef"/>
+  <circle cx="40" cy="40" r="2" fill="#1b3f8f"/>
+  <!-- edge half-dots that pair up across seams -->
+  <g fill="#1b3f8f">
+    <circle cx="40" cy="0" r="3"/>
+    <circle cx="40" cy="80" r="3"/>
+    <circle cx="0" cy="40" r="3"/>
+    <circle cx="80" cy="40" r="3"/>
+  </g>
+</svg>

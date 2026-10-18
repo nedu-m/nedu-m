@@ -17,9 +17,11 @@ Seven years of software engineering with five-plus years of quality and security
 
 ## Evidence
 
-- 71 automated checks in one core regression suite; reduced full regression from 2 days to 5 hours.
-- Quality-gated a 13-service production platform: 67 risk-based scenarios, 19 deployments steered, no release shipped with a known blocker open.
-- Independent security research: [Shipped With Bugs](https://shippedwithbugs.com/) — authorized SaaS security reviews and public vulnerability disclosures, 2 CVEs and 3 GHSAs, including CVE-2026-48781 (JWT confused-deputy → SUPERADMIN takeover on a payments SaaS).
+- Lead finding: one reused JWT secret signed six unrelated token purposes with no audience claim, letting a free account forge SUPERADMIN on a payments SaaS (Postiz). CVE-2026-48781, critical, 3 public advisories, fixed by the maintainers in 55 minutes. Writeup: https://shippedwithbugs.com/writeups/postiz
+- Independent research at [Shipped With Bugs](https://shippedwithbugs.com/): 31 workflows mapped, 79 test scenarios, 45 automated checks, 15 escaped defects captured; repeat regression cut from 8 hours to 2. Public credit for 2 CVEs and 3 GitHub Security Advisories.
+- Release ownership, Africa Tech Policy Tracker (13 services): 29 requirements turned into 67 risk-based scenarios, 43 automated checks, 19 deployments steered, 2,517 monthly users; full regression cut from 2 days to 7 hours; no release approved with a known blocker open.
+- Enterprise validation, DataFlex: average field-defect reproduction cut from 2 days to under 4 hours across 35 escalations, 4 product ecosystems, 21 customer environments.
+- Quality enablement, Springboard: 157 pull requests reviewed, 81 releases quality-gated for a nine-engineer cohort, repeated defect patterns down 29% over three delivery cycles.
 
 ## Contact
 
