@@ -16,25 +16,6 @@ make any result worse.
 Responsible-disclosure work has earned public credit for **2 CVEs** and
 **3 GitHub Security Advisories**.
 
-## Featured: grounded extraction QA
-
-**[qa.nedum.xyz](https://qa.nedum.xyz)** · [source](https://github.com/nedu-m/grounded-extraction-qa)
-
-QA harness for AI that extracts figures from financial statements, the kind of
-tooling used in acquisition due diligence and financial analysis.
-
-- **LLM evaluation:** golden-set testing with precision, recall and grounded recall
-  across six labelled balance sheets and income statements.
-- **Hallucination detection:** every extracted value must quote its source line, and
-  a citation that does not contain its value is caught as fabricated.
-- **Financial data validation:** statements in thousands or millions, ambiguous dates,
-  and balance sheets that do not foot.
-- **Regression gating:** a release gate that fails any prompt or model change that
-  makes a single field worse, run in CI on every commit.
-- **SQL data-quality checks** over a diligence data room: duplicate uploads, missing
-  checklist items, cross-source reconciliation, and brand-asset mismatches.
-- **API testing:** FastAPI service with a Postman collection; 343 pytest tests.
-
 ## What I work on
 
 - **AI-enabled QA:** LLM output evaluation, golden datasets, precision and recall,
