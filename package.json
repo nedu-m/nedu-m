@@ -28,5 +28,8 @@
   },
   "dependencies": {
     "sass": "^1.56.2"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.10"
   }
 }
